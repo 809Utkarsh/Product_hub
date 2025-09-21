@@ -1,0 +1,38 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# dotenv environment variables
+.env
+
+# Logs
+logs/
+*.log
+logs/**/*.log
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Coverage/test output
+coverage/
+*.lcov
+
+# Sequelize CLI (if used)
+.sequelizerc
+
+# Build artifacts
+dist/
+build/
+
+# Optional: Ignore database files (if any local SQLite for testing)
+*.sqlite
+*.sqlite3
+
+# Optional: Ignore upload folders (if you're using them)
+uploads/
+public/uploads/
